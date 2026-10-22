@@ -1,0 +1,14 @@
+--- FILE HASHES (RIPEMD-160) ---
+LICENSE: 147cca67e01ec73388ac2b2ea1fd357828fd892e
+README.md: 56d89811a0153f489e96c217adbbc616b8ed49a8
+go.mod: 7a365ce9eb8c20f2719185cc2f3229165ce04f64
+go.sum: fdf0f9f68fecaa1aa217a1a5a242ed6805083d7f
+img\1.png: 14106d30fa3903001919eb1e4b8a97a215e81f75
+img\2.png: 09507d70adde4780e48a2885525e9d78e1b57b81
+img\3.png: 6abdcc6f71bc8fcbe2f3c4a8a5779e1f2deffaf5
+img\4.png: ab1f834c390f37499f950664b0c286a3ee304d13
+redphone.go: 879bca1ffb2b105c9b05c3c57f5019635b20074d
+redphone.png: c236d0dbd4f1212b1271beb51dadd2425cc318cc
+
+--- ROOT HASH (RIPEMD-160) ---
+fdabecfdce342c666d48f1acc3623c21b49283fd
